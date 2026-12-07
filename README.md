@@ -32,34 +32,34 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-04 by Bank of Mauritius — 24 rates. Updated 2026-12-04.</summary>
+<summary>Table as text: published 2026-12-07 by Bank of Mauritius — 24 rates. Updated 2026-12-07.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | MUR | tt_buy | 30.8115 |
-| AUD | MUR | tt_sell | 32.5984 |
-| CAD | MUR | tt_buy | 32.4014 |
-| CAD | MUR | tt_sell | 34.3203 |
-| CHF | MUR | tt_buy | 53.9708 |
-| CHF | MUR | tt_sell | 55.5831 |
-| CNY | MUR | tt_buy | 6.9704 |
-| CNY | MUR | tt_sell | 7.5505 |
-| EUR | MUR | tt_buy | 49.684 |
-| EUR | MUR | tt_sell | 51.1733 |
-| GBP | MUR | tt_buy | 59.5643 |
-| GBP | MUR | tt_sell | 61.3487 |
+| AUD | MUR | tt_buy | 30.6566 |
+| AUD | MUR | tt_sell | 32.4729 |
+| CAD | MUR | tt_buy | 32.4486 |
+| CAD | MUR | tt_sell | 34.3694 |
+| CHF | MUR | tt_buy | 53.82 |
+| CHF | MUR | tt_sell | 55.4262 |
+| CNY | MUR | tt_buy | 6.9602 |
+| CNY | MUR | tt_sell | 7.5405 |
+| EUR | MUR | tt_buy | 49.6854 |
+| EUR | MUR | tt_sell | 51.1765 |
+| GBP | MUR | tt_buy | 59.6369 |
+| GBP | MUR | tt_sell | 61.4232 |
 | INR | MUR | tt_buy | 0.4998 |
 | INR | MUR | tt_sell | 0.5369 |
-| JPY | MUR | tt_buy | 0.285821 |
-| JPY | MUR | tt_sell | 0.294371 |
-| NZD | MUR | tt_buy | 24.9603 |
-| NZD | MUR | tt_sell | 26.2779 |
-| SGD | MUR | tt_buy | 35.6216 |
-| SGD | MUR | tt_sell | 37.5479 |
-| USD | MUR | tt_buy | 45.9592 |
-| USD | MUR | tt_sell | 47.3468 |
-| ZAR | MUR | tt_buy | 2.6651 |
-| ZAR | MUR | tt_sell | 2.8628 |
+| JPY | MUR | tt_buy | 0.28551 |
+| JPY | MUR | tt_sell | 0.294054 |
+| NZD | MUR | tt_buy | 24.8717 |
+| NZD | MUR | tt_sell | 26.1861 |
+| SGD | MUR | tt_buy | 35.5653 |
+| SGD | MUR | tt_sell | 37.4882 |
+| USD | MUR | tt_buy | 45.9248 |
+| USD | MUR | tt_sell | 47.3105 |
+| ZAR | MUR | tt_buy | 2.6636 |
+| ZAR | MUR | tt_sell | 2.862 |
 
 </details>
 

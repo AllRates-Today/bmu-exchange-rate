@@ -32,34 +32,34 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-08 by Bank of Mauritius — 24 rates. Updated 2026-12-08.</summary>
+<summary>Table as text: published 2026-12-09 by Bank of Mauritius — 24 rates. Updated 2026-12-09.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | MUR | tt_buy | 30.4758 |
-| AUD | MUR | tt_sell | 32.2848 |
-| CAD | MUR | tt_buy | 32.2693 |
-| CAD | MUR | tt_sell | 34.1835 |
-| CHF | MUR | tt_buy | 53.6185 |
-| CHF | MUR | tt_sell | 55.2203 |
-| CNY | MUR | tt_buy | 6.9332 |
-| CNY | MUR | tt_sell | 7.51 |
-| EUR | MUR | tt_buy | 49.7033 |
-| EUR | MUR | tt_sell | 51.1957 |
-| GBP | MUR | tt_buy | 59.4231 |
-| GBP | MUR | tt_sell | 61.2062 |
-| INR | MUR | tt_buy | 0.4996 |
-| INR | MUR | tt_sell | 0.5367 |
-| JPY | MUR | tt_buy | 0.285154 |
-| JPY | MUR | tt_sell | 0.293695 |
-| NZD | MUR | tt_buy | 24.9068 |
-| NZD | MUR | tt_sell | 26.2231 |
-| SGD | MUR | tt_buy | 35.5135 |
-| SGD | MUR | tt_sell | 37.4351 |
-| USD | MUR | tt_buy | 45.7638 |
-| USD | MUR | tt_sell | 47.1449 |
-| ZAR | MUR | tt_buy | 2.6594 |
-| ZAR | MUR | tt_sell | 2.8569 |
+| AUD | MUR | tt_buy | 30.609 |
+| AUD | MUR | tt_sell | 32.4235 |
+| CAD | MUR | tt_buy | 32.3161 |
+| CAD | MUR | tt_sell | 34.23 |
+| CHF | MUR | tt_buy | 53.5004 |
+| CHF | MUR | tt_sell | 55.0957 |
+| CNY | MUR | tt_buy | 6.9329 |
+| CNY | MUR | tt_sell | 7.5093 |
+| EUR | MUR | tt_buy | 49.7104 |
+| EUR | MUR | tt_sell | 51.1989 |
+| GBP | MUR | tt_buy | 59.5813 |
+| GBP | MUR | tt_sell | 61.3659 |
+| INR | MUR | tt_buy | 0.4998 |
+| INR | MUR | tt_sell | 0.5368 |
+| JPY | MUR | tt_buy | 0.284361 |
+| JPY | MUR | tt_sell | 0.29287 |
+| NZD | MUR | tt_buy | 25.0094 |
+| NZD | MUR | tt_sell | 26.3306 |
+| SGD | MUR | tt_buy | 35.5181 |
+| SGD | MUR | tt_sell | 37.4389 |
+| USD | MUR | tt_buy | 45.7605 |
+| USD | MUR | tt_sell | 47.1402 |
+| ZAR | MUR | tt_buy | 2.6574 |
+| ZAR | MUR | tt_sell | 2.8547 |
 
 </details>
 

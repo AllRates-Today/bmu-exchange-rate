@@ -32,34 +32,34 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-17 by Bank of Mauritius — 24 rates. Updated 2026-12-17.</summary>
+<summary>Table as text: published 2026-12-18 by Bank of Mauritius — 24 rates. Updated 2026-12-18.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | MUR | tt_buy | 30.359 |
-| AUD | MUR | tt_sell | 32.1613 |
-| CAD | MUR | tt_buy | 32.452 |
-| CAD | MUR | tt_sell | 34.3747 |
-| CHF | MUR | tt_buy | 53.5046 |
-| CHF | MUR | tt_sell | 55.0999 |
-| CNY | MUR | tt_buy | 7.0144 |
-| CNY | MUR | tt_sell | 7.6013 |
-| EUR | MUR | tt_buy | 49.8594 |
-| EUR | MUR | tt_sell | 51.3505 |
-| GBP | MUR | tt_buy | 59.6355 |
-| GBP | MUR | tt_sell | 61.4189 |
-| INR | MUR | tt_buy | 0.5098 |
-| INR | MUR | tt_sell | 0.5458 |
-| JPY | MUR | tt_buy | 0.288084 |
-| JPY | MUR | tt_sell | 0.296692 |
-| NZD | MUR | tt_buy | 25.0387 |
-| NZD | MUR | tt_sell | 26.3636 |
-| SGD | MUR | tt_buy | 35.9464 |
-| SGD | MUR | tt_sell | 37.8851 |
-| USD | MUR | tt_buy | 46.6888 |
-| USD | MUR | tt_sell | 48.0978 |
-| ZAR | MUR | tt_buy | 2.6635 |
-| ZAR | MUR | tt_sell | 2.8608 |
+| AUD | MUR | tt_buy | 30.5132 |
+| AUD | MUR | tt_sell | 32.3239 |
+| CAD | MUR | tt_buy | 32.4207 |
+| CAD | MUR | tt_sell | 34.3396 |
+| CHF | MUR | tt_buy | 53.6749 |
+| CHF | MUR | tt_sell | 55.2745 |
+| CNY | MUR | tt_buy | 6.9991 |
+| CNY | MUR | tt_sell | 7.5846 |
+| EUR | MUR | tt_buy | 49.8967 |
+| EUR | MUR | tt_sell | 51.3904 |
+| GBP | MUR | tt_buy | 59.5014 |
+| GBP | MUR | tt_sell | 61.2806 |
+| INR | MUR | tt_buy | 0.5077 |
+| INR | MUR | tt_sell | 0.5451 |
+| JPY | MUR | tt_buy | 0.288785 |
+| JPY | MUR | tt_sell | 0.297405 |
+| NZD | MUR | tt_buy | 25.0955 |
+| NZD | MUR | tt_sell | 26.4203 |
+| SGD | MUR | tt_buy | 35.8899 |
+| SGD | MUR | tt_sell | 37.8256 |
+| USD | MUR | tt_buy | 46.5027 |
+| USD | MUR | tt_sell | 47.9013 |
+| ZAR | MUR | tt_buy | 2.6586 |
+| ZAR | MUR | tt_sell | 2.8558 |
 
 </details>
 
